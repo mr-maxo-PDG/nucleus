@@ -1,0 +1,29 @@
+[package]
+name = "nucleus-server"
+version = "0.0.1"
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow = "1.0.104"
+axum = "0.8.9"
+clap = { version = "4.6.7", features = ["derive"] }
+futures-util = "0.3.34"
+globset = "0.4.21"
+grep-matcher = "0.1.9"
+grep-regex = "0.1.14"
+grep-searcher = "0.1.17"
+ignore = "0.4.34"
+regex-syntax = "0.8"
+rusqlite = { version = "0.41.1", features = ["bundled"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+serde_urlencoded = "0.7.1"
+sha2 = "0.11.1"
+tokio = { version = "1.54.1", features = ["rt-multi-thread", "net", "fs", "macros", "sync"] }
+tokio-util = { version = "0.7.20", features = ["io"] }
+ureq = { version = "3.5.1", default-features = false, features = ["json"] }
+zstd = "0.13.1"
+
+[dev-dependencies]
+tempfile = "3.27.0"

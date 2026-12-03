@@ -1,0 +1,13 @@
+Nucleus includes code derived from the following third-party works. Their
+license texts are in the licenses/ folder.
+
+Google codesearch, index/regexp.go
+  Copyright (c) 2011 The Go Authors. All rights reserved.
+  BSD-3-Clause, licenses/codesearch-BSD-3-Clause.txt
+  Ported in crates/nucleus-server/src/trigram.rs.
+
+ripgrep, crates/core/flags/hiargs.rs
+  Copyright (c) 2015 Andrew Gallant
+  MIT, licenses/ripgrep-MIT.txt
+  suggest_text, adapted in crates/nucleus-server/src/search.rs.
+  suggest_multiline and suggest_pcre2, adapted in crates/nuc/src/grep_tool.rs.

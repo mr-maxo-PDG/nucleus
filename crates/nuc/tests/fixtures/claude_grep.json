@@ -1,0 +1,1118 @@
+{
+ "claude_code": "2.1.319",
+ "root": "C:/capture/mcp/cap/tree",
+ "files": [
+  {
+   "path": "alpha.txt",
+   "base64": "bmVlZGxlIG9uZQpoYXkKbmVlZGxlIHR3bwpoYXkKaGF5CmhheQpORUVETEUgdXBwZXIK",
+   "mtime_offset": 50
+  },
+  {
+   "path": "beta.md",
+   "base64": "bm8gbWF0Y2ggaGVyZQpuZWVkbGUgaW4gYmV0YQo=",
+   "mtime_offset": 10
+  },
+  {
+   "path": "src/main.rs",
+   "base64": "Zm4gbWFpbigpIHsKICAgIGxldCBuZWVkbGUgPSAxOwogICAgcHJpbnRsbiEoInt9IiwgbmVlZGxlKTsKfQo=",
+   "mtime_offset": 40
+  },
+  {
+   "path": "src/lib.rs",
+   "base64": "cHViIGZuIGhheSgpIHt9Ci8vIG5lZWRsZSBjb21tZW50Cg==",
+   "mtime_offset": 40
+  },
+  {
+   "path": "src/deep/x.py",
+   "base64": "bmVlZGxlID0gJ3B5JwpkZWYgZigpOgogICAgcmV0dXJuIG5lZWRsZQo=",
+   "mtime_offset": 30
+  },
+  {
+   "path": "crlf.txt",
+   "base64": "bmVlZGxlIGNybGYNCnNlY29uZA0K",
+   "mtime_offset": 20
+  },
+  {
+   "path": "long.txt",
+   "base64": "eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4IG5lZWRsZSB5eXl5eXl5eXl5CnNob3J0IG5lZWRsZQo=",
+   "mtime_offset": 60
+  },
+  {
+   "path": ".hidden.txt",
+   "base64": "bmVlZGxlIGhpZGRlbgo=",
+   "mtime_offset": 5
+  },
+  {
+   "path": "bin.dat",
+   "base64": "bmVlZGxlAGJpbmFyeQo=",
+   "mtime_offset": 70
+  },
+  {
+   "path": "multi.txt",
+   "base64": "c3RhcnQgb2YgYmxvY2sKbWlkZGxlCmVuZCBvZiBibG9jawo=",
+   "mtime_offset": 15
+  },
+  {
+   "path": "big/pins.txt",
+   "base64": "cGluIDAKcGluIDEKcGluIDIKcGluIDMKcGluIDQKcGluIDUKcGluIDYKcGluIDcKcGluIDgKcGluIDkKcGluIDEwCnBpbiAxMQpwaW4gMTIKcGluIDEzCnBpbiAxNApwaW4gMTUKcGluIDE2CnBpbiAxNwpwaW4gMTgKcGluIDE5CnBpbiAyMApwaW4gMjEKcGluIDIyCnBpbiAyMwpwaW4gMjQKcGluIDI1CnBpbiAyNgpwaW4gMjcKcGluIDI4CnBpbiAyOQpwaW4gMzAKcGluIDMxCnBpbiAzMgpwaW4gMzMKcGluIDM0CnBpbiAzNQpwaW4gMzYKcGluIDM3CnBpbiAzOApwaW4gMzkKcGluIDQwCnBpbiA0MQpwaW4gNDIKcGluIDQzCnBpbiA0NApwaW4gNDUKcGluIDQ2CnBpbiA0NwpwaW4gNDgKcGluIDQ5CnBpbiA1MApwaW4gNTEKcGluIDUyCnBpbiA1MwpwaW4gNTQKcGluIDU1CnBpbiA1NgpwaW4gNTcKcGluIDU4CnBpbiA1OQpwaW4gNjAKcGluIDYxCnBpbiA2MgpwaW4gNjMKcGluIDY0CnBpbiA2NQpwaW4gNjYKcGluIDY3CnBpbiA2OApwaW4gNjkKcGluIDcwCnBpbiA3MQpwaW4gNzIKcGluIDczCnBpbiA3NApwaW4gNzUKcGluIDc2CnBpbiA3NwpwaW4gNzgKcGluIDc5CnBpbiA4MApwaW4gODEKcGluIDgyCnBpbiA4MwpwaW4gODQKcGluIDg1CnBpbiA4NgpwaW4gODcKcGluIDg4CnBpbiA4OQpwaW4gOTAKcGluIDkxCnBpbiA5MgpwaW4gOTMKcGluIDk0CnBpbiA5NQpwaW4gOTYKcGluIDk3CnBpbiA5OApwaW4gOTkKcGluIDEwMApwaW4gMTAxCnBpbiAxMDIKcGluIDEwMwpwaW4gMTA0CnBpbiAxMDUKcGluIDEwNgpwaW4gMTA3CnBpbiAxMDgKcGluIDEwOQpwaW4gMTEwCnBpbiAxMTEKcGluIDExMgpwaW4gMTEzCnBpbiAxMTQKcGluIDExNQpwaW4gMTE2CnBpbiAxMTcKcGluIDExOApwaW4gMTE5CnBpbiAxMjAKcGluIDEyMQpwaW4gMTIyCnBpbiAxMjMKcGluIDEyNApwaW4gMTI1CnBpbiAxMjYKcGluIDEyNwpwaW4gMTI4CnBpbiAxMjkKcGluIDEzMApwaW4gMTMxCnBpbiAxMzIKcGluIDEzMwpwaW4gMTM0CnBpbiAxMzUKcGluIDEzNgpwaW4gMTM3CnBpbiAxMzgKcGluIDEzOQpwaW4gMTQwCnBpbiAxNDEKcGluIDE0MgpwaW4gMTQzCnBpbiAxNDQKcGluIDE0NQpwaW4gMTQ2CnBpbiAxNDcKcGluIDE0OApwaW4gMTQ5CnBpbiAxNTAKcGluIDE1MQpwaW4gMTUyCnBpbiAxNTMKcGluIDE1NApwaW4gMTU1CnBpbiAxNTYKcGluIDE1NwpwaW4gMTU4CnBpbiAxNTkKcGluIDE2MApwaW4gMTYxCnBpbiAxNjIKcGluIDE2MwpwaW4gMTY0CnBpbiAxNjUKcGluIDE2NgpwaW4gMTY3CnBpbiAxNjgKcGluIDE2OQpwaW4gMTcwCnBpbiAxNzEKcGluIDE3MgpwaW4gMTczCnBpbiAxNzQKcGluIDE3NQpwaW4gMTc2CnBpbiAxNzcKcGluIDE3OApwaW4gMTc5CnBpbiAxODAKcGluIDE4MQpwaW4gMTgyCnBpbiAxODMKcGluIDE4NApwaW4gMTg1CnBpbiAxODYKcGluIDE4NwpwaW4gMTg4CnBpbiAxODkKcGluIDE5MApwaW4gMTkxCnBpbiAxOTIKcGluIDE5MwpwaW4gMTk0CnBpbiAxOTUKcGluIDE5NgpwaW4gMTk3CnBpbiAxOTgKcGluIDE5OQpwaW4gMjAwCnBpbiAyMDEKcGluIDIwMgpwaW4gMjAzCnBpbiAyMDQKcGluIDIwNQpwaW4gMjA2CnBpbiAyMDcKcGluIDIwOApwaW4gMjA5CnBpbiAyMTAKcGluIDIxMQpwaW4gMjEyCnBpbiAyMTMKcGluIDIxNApwaW4gMjE1CnBpbiAyMTYKcGluIDIxNwpwaW4gMjE4CnBpbiAyMTkKcGluIDIyMApwaW4gMjIxCnBpbiAyMjIKcGluIDIyMwpwaW4gMjI0CnBpbiAyMjUKcGluIDIyNgpwaW4gMjI3CnBpbiAyMjgKcGluIDIyOQpwaW4gMjMwCnBpbiAyMzEKcGluIDIzMgpwaW4gMjMzCnBpbiAyMzQKcGluIDIzNQpwaW4gMjM2CnBpbiAyMzcKcGluIDIzOApwaW4gMjM5CnBpbiAyNDAKcGluIDI0MQpwaW4gMjQyCnBpbiAyNDMKcGluIDI0NApwaW4gMjQ1CnBpbiAyNDYKcGluIDI0NwpwaW4gMjQ4CnBpbiAyNDkKcGluIDI1MApwaW4gMjUxCnBpbiAyNTIKcGluIDI1MwpwaW4gMjU0CnBpbiAyNTUKcGluIDI1NgpwaW4gMjU3CnBpbiAyNTgKcGluIDI1OQo=",
+   "mtime_offset": 1
+  },
+  {
+   "path": "with space/s.txt",
+   "base64": "bmVlZGxlIHNwYWNlZAo=",
+   "mtime_offset": 25
+  },
+  {
+   "path": "uni.txt",
+   "base64": "bmHDr3ZlIG5lZWRsZSDDvAo=",
+   "mtime_offset": 35
+  },
+  {
+   "path": "dash.txt",
+   "base64": "YSAtZGFzaC0gbGluZQo=",
+   "mtime_offset": 45
+  },
+  {
+   "path": "tie/B.txt",
+   "base64": "a25vdAo=",
+   "mtime_offset": 80
+  },
+  {
+   "path": "tie/a.txt",
+   "base64": "a25vdAo=",
+   "mtime_offset": 80
+  },
+  {
+   "path": "tie/c.txt",
+   "base64": "a25vdAo=",
+   "mtime_offset": 80
+  },
+  {
+   "path": "tie/aB.txt",
+   "base64": "a25vdAo=",
+   "mtime_offset": 80
+  },
+  {
+   "path": "tie/ac.txt",
+   "base64": "a25vdAo=",
+   "mtime_offset": 80
+  },
+  {
+   "path": "tie/a_b.txt",
+   "base64": "a25vdAo=",
+   "mtime_offset": 80
+  },
+  {
+   "path": "tie/a-b.txt",
+   "base64": "a25vdAo=",
+   "mtime_offset": 80
+  },
+  {
+   "path": "tie/a.b.txt",
+   "base64": "a25vdAo=",
+   "mtime_offset": 80
+  },
+  {
+   "path": "tie/a b.txt",
+   "base64": "a25vdAo=",
+   "mtime_offset": 80
+  },
+  {
+   "path": "tie/a1.txt",
+   "base64": "a25vdAo=",
+   "mtime_offset": 80
+  },
+  {
+   "path": "tie/a10.txt",
+   "base64": "a25vdAo=",
+   "mtime_offset": 80
+  },
+  {
+   "path": "tie/a2.txt",
+   "base64": "a25vdAo=",
+   "mtime_offset": 80
+  },
+  {
+   "path": "tie/sub/z.txt",
+   "base64": "a25vdAo=",
+   "mtime_offset": 80
+  },
+  {
+   "path": "tie/Z.txt",
+   "base64": "a25vdAo=",
+   "mtime_offset": 80
+  },
+  {
+   "path": "tie/eb.txt",
+   "base64": "a25vdAo=",
+   "mtime_offset": 80
+  },
+  {
+   "path": "tie/éa.txt",
+   "base64": "a25vdAo=",
+   "mtime_offset": 80
+  },
+  {
+   "path": "wide/w500.txt",
+   "base64": "d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d2tub3QK",
+   "mtime_offset": 81
+  },
+  {
+   "path": "wide/w501.txt",
+   "base64": "d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3drbm90Cg==",
+   "mtime_offset": 82
+  },
+  {
+   "path": "wide/crlf500.txt",
+   "base64": "d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d3d2tub3QNCg==",
+   "mtime_offset": 83
+  },
+  {
+   "path": "wide/ctx.txt",
+   "base64": "a25vdCBzaG9ydApjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2MK",
+   "mtime_offset": 84
+  }
+ ],
+ "cases": [
+  {
+   "run": "files",
+   "cwd": "",
+   "input": {
+    "pattern": "needle"
+   },
+   "output": "Found 10 files\nlong.txt\nalpha.txt\nsrc\\lib.rs\nsrc\\main.rs\nuni.txt\nsrc\\deep\\x.py\nwith space\\s.txt\ncrlf.txt\nbeta.md\n.hidden.txt",
+   "is_error": false
+  },
+  {
+   "run": "files",
+   "cwd": "",
+   "input": {
+    "pattern": "zzznomatch"
+   },
+   "output": "No files found",
+   "is_error": false
+  },
+  {
+   "run": "files",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "output_mode": "files_with_matches",
+    "head_limit": 3
+   },
+   "output": "Found 3 files limit: 3\nlong.txt\nalpha.txt\nsrc\\lib.rs",
+   "is_error": false
+  },
+  {
+   "run": "files",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "offset": 2
+   },
+   "output": "Found 8 files offset: 2\nsrc\\lib.rs\nsrc\\main.rs\nuni.txt\nsrc\\deep\\x.py\nwith space\\s.txt\ncrlf.txt\nbeta.md\n.hidden.txt",
+   "is_error": false
+  },
+  {
+   "run": "files",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "head_limit": 2,
+    "offset": 3
+   },
+   "output": "Found 2 files limit: 2, offset: 3\nsrc\\main.rs\nuni.txt",
+   "is_error": false
+  },
+  {
+   "run": "files",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "offset": 50
+   },
+   "output": "No entries at this offset. [Showing results with pagination = offset: 50]",
+   "is_error": false
+  },
+  {
+   "run": "files",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "head_limit": 0
+   },
+   "output": "Found 10 files\nlong.txt\nalpha.txt\nsrc\\lib.rs\nsrc\\main.rs\nuni.txt\nsrc\\deep\\x.py\nwith space\\s.txt\ncrlf.txt\nbeta.md\n.hidden.txt",
+   "is_error": false
+  },
+  {
+   "run": "files",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "path": "src"
+   },
+   "output": "Found 3 files\nsrc\\lib.rs\nsrc\\main.rs\nsrc\\deep\\x.py",
+   "is_error": false
+  },
+  {
+   "run": "files",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "path": "C:/capture/mcp/cap/tree/src"
+   },
+   "output": "Found 3 files\nsrc\\lib.rs\nsrc\\main.rs\nsrc\\deep\\x.py",
+   "is_error": false
+  },
+  {
+   "run": "files",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "path": "alpha.txt"
+   },
+   "output": "Found 1 file\nalpha.txt",
+   "is_error": false
+  },
+  {
+   "run": "files",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "glob": "*.rs"
+   },
+   "output": "Found 2 files\nsrc\\lib.rs\nsrc\\main.rs",
+   "is_error": false
+  },
+  {
+   "run": "files",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "glob": "*.{rs,py}"
+   },
+   "output": "Found 3 files\nsrc\\lib.rs\nsrc\\main.rs\nsrc\\deep\\x.py",
+   "is_error": false
+  },
+  {
+   "run": "files",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "glob": "*.rs *.md"
+   },
+   "output": "Found 3 files\nsrc\\lib.rs\nsrc\\main.rs\nbeta.md",
+   "is_error": false
+  },
+  {
+   "run": "files",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "glob": "*.rs,*.md"
+   },
+   "output": "Found 3 files\nsrc\\lib.rs\nsrc\\main.rs\nbeta.md",
+   "is_error": false
+  },
+  {
+   "run": "files",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "type": "rust"
+   },
+   "output": "Found 2 files\nsrc\\lib.rs\nsrc\\main.rs",
+   "is_error": false
+  },
+  {
+   "run": "files",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "type": "nosuchtype"
+   },
+   "output": "Search failed — ripgrep rejected the pattern, glob, or file type without searching:\nrg: unrecognized file type: nosuchtype",
+   "is_error": true
+  },
+  {
+   "run": "files",
+   "cwd": "",
+   "input": {
+    "pattern": "(unclosed"
+   },
+   "output": "Search failed — ripgrep rejected the pattern, glob, or file type without searching:\nrg: regex parse error:\n    (?:(unclosed)\n    ^\nerror: unclosed group",
+   "is_error": true
+  },
+  {
+   "run": "files",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "path": "missing_dir"
+   },
+   "output": "Path does not exist: missing_dir. Note: your current working directory is C:\\capture\\mcp\\cap\\tree.",
+   "is_error": true
+  },
+  {
+   "run": "files",
+   "cwd": "",
+   "input": {
+    "pattern": "NEEDLE",
+    "-i": true
+   },
+   "output": "Found 10 files\nlong.txt\nalpha.txt\nsrc\\lib.rs\nsrc\\main.rs\nuni.txt\nsrc\\deep\\x.py\nwith space\\s.txt\ncrlf.txt\nbeta.md\n.hidden.txt",
+   "is_error": false
+  },
+  {
+   "run": "files",
+   "cwd": "",
+   "input": {
+    "pattern": "pin 1"
+   },
+   "output": "Found 1 file\nbig\\pins.txt",
+   "is_error": false
+  },
+  {
+   "run": "content",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "output_mode": "content"
+   },
+   "output": "alpha.txt:1:needle one\nalpha.txt:3:needle two\nbeta.md:2:needle in beta\n.hidden.txt:1:needle hidden\ncrlf.txt:1:needle crlf\nlong.txt:1:[Omitted long matching line]\nlong.txt:2:short needle\nuni.txt:1:naïve needle ü\nwith space\\s.txt:1:needle spaced\nsrc\\main.rs:2:    let needle = 1;\nsrc\\main.rs:3:    println!(\"{}\", needle);\nsrc\\lib.rs:2:// needle comment\nsrc\\deep\\x.py:1:needle = 'py'\nsrc\\deep\\x.py:3:    return needle",
+   "is_error": false
+  },
+  {
+   "run": "content",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "output_mode": "content",
+    "-n": false
+   },
+   "output": ".hidden.txt:needle hidden\nalpha.txt:needle one\nalpha.txt:needle two\nbeta.md:needle in beta\ncrlf.txt:needle crlf\nlong.txt:[Omitted long matching line]\nlong.txt:short needle\nsrc\\lib.rs:// needle comment\nuni.txt:naïve needle ü\nsrc\\main.rs:    let needle = 1;\nsrc\\main.rs:    println!(\"{}\", needle);\nwith space\\s.txt:needle spaced\nsrc\\deep\\x.py:needle = 'py'\nsrc\\deep\\x.py:    return needle",
+   "is_error": false
+  },
+  {
+   "run": "content",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "output_mode": "content",
+    "-i": true
+   },
+   "output": "crlf.txt:1:needle crlf\nalpha.txt:1:needle one\nalpha.txt:3:needle two\nalpha.txt:7:NEEDLE upper\n.hidden.txt:1:needle hidden\nbeta.md:2:needle in beta\nlong.txt:1:[Omitted long matching line]\nlong.txt:2:short needle\nuni.txt:1:naïve needle ü\nwith space\\s.txt:1:needle spaced\nsrc\\lib.rs:2:// needle comment\nsrc\\main.rs:2:    let needle = 1;\nsrc\\main.rs:3:    println!(\"{}\", needle);\nsrc\\deep\\x.py:1:needle = 'py'\nsrc\\deep\\x.py:3:    return needle",
+   "is_error": false
+  },
+  {
+   "run": "content",
+   "cwd": "",
+   "input": {
+    "pattern": "needle two",
+    "output_mode": "content",
+    "-C": 1
+   },
+   "output": "alpha.txt-2-hay\nalpha.txt:3:needle two\nalpha.txt-4-hay",
+   "is_error": false
+  },
+  {
+   "run": "content",
+   "cwd": "",
+   "input": {
+    "pattern": "needle two",
+    "output_mode": "content",
+    "context": 1
+   },
+   "output": "alpha.txt-2-hay\nalpha.txt:3:needle two\nalpha.txt-4-hay",
+   "is_error": false
+  },
+  {
+   "run": "content",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "output_mode": "content",
+    "-A": 1,
+    "path": "alpha.txt"
+   },
+   "output": "1:needle one\n2-hay\n3:needle two\n4-hay",
+   "is_error": false
+  },
+  {
+   "run": "content",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "output_mode": "content",
+    "-B": 2,
+    "path": "src"
+   },
+   "output": "src\\main.rs-1-fn main() {\nsrc\\main.rs:2:    let needle = 1;\nsrc\\main.rs:3:    println!(\"{}\", needle);\n--\nsrc\\lib.rs-1-pub fn hay() {}\nsrc\\lib.rs:2:// needle comment\n--\nsrc\\deep\\x.py:1:needle = 'py'\nsrc\\deep\\x.py-2-def f():\nsrc\\deep\\x.py:3:    return needle",
+   "is_error": false
+  },
+  {
+   "run": "content",
+   "cwd": "",
+   "input": {
+    "pattern": "zzznomatch",
+    "output_mode": "content"
+   },
+   "output": "No matches found",
+   "is_error": false
+  },
+  {
+   "run": "content",
+   "cwd": "",
+   "input": {
+    "pattern": "pin",
+    "output_mode": "content"
+   },
+   "output": "big\\pins.txt:1:pin 0\nbig\\pins.txt:2:pin 1\nbig\\pins.txt:3:pin 2\nbig\\pins.txt:4:pin 3\nbig\\pins.txt:5:pin 4\nbig\\pins.txt:6:pin 5\nbig\\pins.txt:7:pin 6\nbig\\pins.txt:8:pin 7\nbig\\pins.txt:9:pin 8\nbig\\pins.txt:10:pin 9\nbig\\pins.txt:11:pin 10\nbig\\pins.txt:12:pin 11\nbig\\pins.txt:13:pin 12\nbig\\pins.txt:14:pin 13\nbig\\pins.txt:15:pin 14\nbig\\pins.txt:16:pin 15\nbig\\pins.txt:17:pin 16\nbig\\pins.txt:18:pin 17\nbig\\pins.txt:19:pin 18\nbig\\pins.txt:20:pin 19\nbig\\pins.txt:21:pin 20\nbig\\pins.txt:22:pin 21\nbig\\pins.txt:23:pin 22\nbig\\pins.txt:24:pin 23\nbig\\pins.txt:25:pin 24\nbig\\pins.txt:26:pin 25\nbig\\pins.txt:27:pin 26\nbig\\pins.txt:28:pin 27\nbig\\pins.txt:29:pin 28\nbig\\pins.txt:30:pin 29\nbig\\pins.txt:31:pin 30\nbig\\pins.txt:32:pin 31\nbig\\pins.txt:33:pin 32\nbig\\pins.txt:34:pin 33\nbig\\pins.txt:35:pin 34\nbig\\pins.txt:36:pin 35\nbig\\pins.txt:37:pin 36\nbig\\pins.txt:38:pin 37\nbig\\pins.txt:39:pin 38\nbig\\pins.txt:40:pin 39\nbig\\pins.txt:41:pin 40\nbig\\pins.txt:42:pin 41\nbig\\pins.txt:43:pin 42\nbig\\pins.txt:44:pin 43\nbig\\pins.txt:45:pin 44\nbig\\pins.txt:46:pin 45\nbig\\pins.txt:47:pin 46\nbig\\pins.txt:48:pin 47\nbig\\pins.txt:49:pin 48\nbig\\pins.txt:50:pin 49\nbig\\pins.txt:51:pin 50\nbig\\pins.txt:52:pin 51\nbig\\pins.txt:53:pin 52\nbig\\pins.txt:54:pin 53\nbig\\pins.txt:55:pin 54\nbig\\pins.txt:56:pin 55\nbig\\pins.txt:57:pin 56\nbig\\pins.txt:58:pin 57\nbig\\pins.txt:59:pin 58\nbig\\pins.txt:60:pin 59\nbig\\pins.txt:61:pin 60\nbig\\pins.txt:62:pin 61\nbig\\pins.txt:63:pin 62\nbig\\pins.txt:64:pin 63\nbig\\pins.txt:65:pin 64\nbig\\pins.txt:66:pin 65\nbig\\pins.txt:67:pin 66\nbig\\pins.txt:68:pin 67\nbig\\pins.txt:69:pin 68\nbig\\pins.txt:70:pin 69\nbig\\pins.txt:71:pin 70\nbig\\pins.txt:72:pin 71\nbig\\pins.txt:73:pin 72\nbig\\pins.txt:74:pin 73\nbig\\pins.txt:75:pin 74\nbig\\pins.txt:76:pin 75\nbig\\pins.txt:77:pin 76\nbig\\pins.txt:78:pin 77\nbig\\pins.txt:79:pin 78\nbig\\pins.txt:80:pin 79\nbig\\pins.txt:81:pin 80\nbig\\pins.txt:82:pin 81\nbig\\pins.txt:83:pin 82\nbig\\pins.txt:84:pin 83\nbig\\pins.txt:85:pin 84\nbig\\pins.txt:86:pin 85\nbig\\pins.txt:87:pin 86\nbig\\pins.txt:88:pin 87\nbig\\pins.txt:89:pin 88\nbig\\pins.txt:90:pin 89\nbig\\pins.txt:91:pin 90\nbig\\pins.txt:92:pin 91\nbig\\pins.txt:93:pin 92\nbig\\pins.txt:94:pin 93\nbig\\pins.txt:95:pin 94\nbig\\pins.txt:96:pin 95\nbig\\pins.txt:97:pin 96\nbig\\pins.txt:98:pin 97\nbig\\pins.txt:99:pin 98\nbig\\pins.txt:100:pin 99\nbig\\pins.txt:101:pin 100\nbig\\pins.txt:102:pin 101\nbig\\pins.txt:103:pin 102\nbig\\pins.txt:104:pin 103\nbig\\pins.txt:105:pin 104\nbig\\pins.txt:106:pin 105\nbig\\pins.txt:107:pin 106\nbig\\pins.txt:108:pin 107\nbig\\pins.txt:109:pin 108\nbig\\pins.txt:110:pin 109\nbig\\pins.txt:111:pin 110\nbig\\pins.txt:112:pin 111\nbig\\pins.txt:113:pin 112\nbig\\pins.txt:114:pin 113\nbig\\pins.txt:115:pin 114\nbig\\pins.txt:116:pin 115\nbig\\pins.txt:117:pin 116\nbig\\pins.txt:118:pin 117\nbig\\pins.txt:119:pin 118\nbig\\pins.txt:120:pin 119\nbig\\pins.txt:121:pin 120\nbig\\pins.txt:122:pin 121\nbig\\pins.txt:123:pin 122\nbig\\pins.txt:124:pin 123\nbig\\pins.txt:125:pin 124\nbig\\pins.txt:126:pin 125\nbig\\pins.txt:127:pin 126\nbig\\pins.txt:128:pin 127\nbig\\pins.txt:129:pin 128\nbig\\pins.txt:130:pin 129\nbig\\pins.txt:131:pin 130\nbig\\pins.txt:132:pin 131\nbig\\pins.txt:133:pin 132\nbig\\pins.txt:134:pin 133\nbig\\pins.txt:135:pin 134\nbig\\pins.txt:136:pin 135\nbig\\pins.txt:137:pin 136\nbig\\pins.txt:138:pin 137\nbig\\pins.txt:139:pin 138\nbig\\pins.txt:140:pin 139\nbig\\pins.txt:141:pin 140\nbig\\pins.txt:142:pin 141\nbig\\pins.txt:143:pin 142\nbig\\pins.txt:144:pin 143\nbig\\pins.txt:145:pin 144\nbig\\pins.txt:146:pin 145\nbig\\pins.txt:147:pin 146\nbig\\pins.txt:148:pin 147\nbig\\pins.txt:149:pin 148\nbig\\pins.txt:150:pin 149\nbig\\pins.txt:151:pin 150\nbig\\pins.txt:152:pin 151\nbig\\pins.txt:153:pin 152\nbig\\pins.txt:154:pin 153\nbig\\pins.txt:155:pin 154\nbig\\pins.txt:156:pin 155\nbig\\pins.txt:157:pin 156\nbig\\pins.txt:158:pin 157\nbig\\pins.txt:159:pin 158\nbig\\pins.txt:160:pin 159\nbig\\pins.txt:161:pin 160\nbig\\pins.txt:162:pin 161\nbig\\pins.txt:163:pin 162\nbig\\pins.txt:164:pin 163\nbig\\pins.txt:165:pin 164\nbig\\pins.txt:166:pin 165\nbig\\pins.txt:167:pin 166\nbig\\pins.txt:168:pin 167\nbig\\pins.txt:169:pin 168\nbig\\pins.txt:170:pin 169\nbig\\pins.txt:171:pin 170\nbig\\pins.txt:172:pin 171\nbig\\pins.txt:173:pin 172\nbig\\pins.txt:174:pin 173\nbig\\pins.txt:175:pin 174\nbig\\pins.txt:176:pin 175\nbig\\pins.txt:177:pin 176\nbig\\pins.txt:178:pin 177\nbig\\pins.txt:179:pin 178\nbig\\pins.txt:180:pin 179\nbig\\pins.txt:181:pin 180\nbig\\pins.txt:182:pin 181\nbig\\pins.txt:183:pin 182\nbig\\pins.txt:184:pin 183\nbig\\pins.txt:185:pin 184\nbig\\pins.txt:186:pin 185\nbig\\pins.txt:187:pin 186\nbig\\pins.txt:188:pin 187\nbig\\pins.txt:189:pin 188\nbig\\pins.txt:190:pin 189\nbig\\pins.txt:191:pin 190\nbig\\pins.txt:192:pin 191\nbig\\pins.txt:193:pin 192\nbig\\pins.txt:194:pin 193\nbig\\pins.txt:195:pin 194\nbig\\pins.txt:196:pin 195\nbig\\pins.txt:197:pin 196\nbig\\pins.txt:198:pin 197\nbig\\pins.txt:199:pin 198\nbig\\pins.txt:200:pin 199\nbig\\pins.txt:201:pin 200\nbig\\pins.txt:202:pin 201\nbig\\pins.txt:203:pin 202\nbig\\pins.txt:204:pin 203\nbig\\pins.txt:205:pin 204\nbig\\pins.txt:206:pin 205\nbig\\pins.txt:207:pin 206\nbig\\pins.txt:208:pin 207\nbig\\pins.txt:209:pin 208\nbig\\pins.txt:210:pin 209\nbig\\pins.txt:211:pin 210\nbig\\pins.txt:212:pin 211\nbig\\pins.txt:213:pin 212\nbig\\pins.txt:214:pin 213\nbig\\pins.txt:215:pin 214\nbig\\pins.txt:216:pin 215\nbig\\pins.txt:217:pin 216\nbig\\pins.txt:218:pin 217\nbig\\pins.txt:219:pin 218\nbig\\pins.txt:220:pin 219\nbig\\pins.txt:221:pin 220\nbig\\pins.txt:222:pin 221\nbig\\pins.txt:223:pin 222\nbig\\pins.txt:224:pin 223\nbig\\pins.txt:225:pin 224\nbig\\pins.txt:226:pin 225\nbig\\pins.txt:227:pin 226\nbig\\pins.txt:228:pin 227\nbig\\pins.txt:229:pin 228\nbig\\pins.txt:230:pin 229\nbig\\pins.txt:231:pin 230\nbig\\pins.txt:232:pin 231\nbig\\pins.txt:233:pin 232\nbig\\pins.txt:234:pin 233\nbig\\pins.txt:235:pin 234\nbig\\pins.txt:236:pin 235\nbig\\pins.txt:237:pin 236\nbig\\pins.txt:238:pin 237\nbig\\pins.txt:239:pin 238\nbig\\pins.txt:240:pin 239\nbig\\pins.txt:241:pin 240\nbig\\pins.txt:242:pin 241\nbig\\pins.txt:243:pin 242\nbig\\pins.txt:244:pin 243\nbig\\pins.txt:245:pin 244\nbig\\pins.txt:246:pin 245\nbig\\pins.txt:247:pin 246\nbig\\pins.txt:248:pin 247\nbig\\pins.txt:249:pin 248\nbig\\pins.txt:250:pin 249\n\n[Showing results with pagination = limit: 250]",
+   "is_error": false
+  },
+  {
+   "run": "content",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "output_mode": "content",
+    "head_limit": 3,
+    "offset": 2
+   },
+   "output": "beta.md:2:needle in beta\nuni.txt:1:naïve needle ü\ncrlf.txt:1:needle crlf\n\n[Showing results with pagination = limit: 3, offset: 2]",
+   "is_error": false
+  },
+  {
+   "run": "content",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "output_mode": "content",
+    "offset": 500
+   },
+   "output": "No entries at this offset\n\n[Showing results with pagination = offset: 500]",
+   "is_error": false
+  },
+  {
+   "run": "content",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "output_mode": "content",
+    "path": "C:/capture/mcp/cap/tree/alpha.txt"
+   },
+   "output": "1:needle one\n3:needle two",
+   "is_error": false
+  },
+  {
+   "run": "content",
+   "cwd": "",
+   "input": {
+    "pattern": "ne+dle",
+    "output_mode": "content",
+    "-o": true
+   },
+   "output": ".hidden.txt:1:needle\nbeta.md:2:needle\nalpha.txt:1:needle\nalpha.txt:3:needle\ncrlf.txt:1:needle\nlong.txt:1:needle\nlong.txt:2:needle\nuni.txt:1:needle\nsrc\\main.rs:2:needle\nsrc\\main.rs:3:needle\nwith space\\s.txt:1:needle\nsrc\\lib.rs:2:needle\nsrc\\deep\\x.py:1:needle\nsrc\\deep\\x.py:3:needle",
+   "is_error": false
+  },
+  {
+   "run": "content",
+   "cwd": "",
+   "input": {
+    "pattern": "needle (one|two)",
+    "output_mode": "content",
+    "-o": true,
+    "-n": false
+   },
+   "output": "alpha.txt:needle one\nalpha.txt:needle two",
+   "is_error": false
+  },
+  {
+   "run": "content",
+   "cwd": "",
+   "input": {
+    "pattern": "start of block\\nmiddle",
+    "output_mode": "content",
+    "multiline": true
+   },
+   "output": "multi.txt:1:start of block\nmulti.txt:2:middle",
+   "is_error": false
+  },
+  {
+   "run": "content",
+   "cwd": "",
+   "input": {
+    "pattern": "block.*block",
+    "multiline": true
+   },
+   "output": "Found 1 file\nmulti.txt",
+   "is_error": false
+  },
+  {
+   "run": "content",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "output_mode": "content",
+    "glob": "*.txt",
+    "-C": 1
+   },
+   "output": ".hidden.txt:1:needle hidden\n--\nalpha.txt:1:needle one\nalpha.txt-2-hay\nalpha.txt:3:needle two\nalpha.txt-4-hay\n--\ncrlf.txt:1:needle crlf\ncrlf.txt-2-second\n--\nlong.txt:1:[Omitted long matching line]\nlong.txt:2:short needle\n--\nuni.txt:1:naïve needle ü\n--\nwith space\\s.txt:1:needle spaced",
+   "is_error": false
+  },
+  {
+   "run": "content",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "output_mode": "content",
+    "type": "py"
+   },
+   "output": "src\\deep\\x.py:1:needle = 'py'\nsrc\\deep\\x.py:3:    return needle",
+   "is_error": false
+  },
+  {
+   "run": "count",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "output_mode": "count"
+   },
+   "output": ".hidden.txt:1\nalpha.txt:2\nbeta.md:1\ncrlf.txt:1\nlong.txt:2\nuni.txt:1\nsrc\\lib.rs:1\nsrc\\deep\\x.py:2\nsrc\\main.rs:2\nwith space\\s.txt:1\n\nFound 14 total occurrences across 10 files.",
+   "is_error": false
+  },
+  {
+   "run": "count",
+   "cwd": "",
+   "input": {
+    "pattern": "zzznomatch",
+    "output_mode": "count"
+   },
+   "output": "No matches found\n\nFound 0 total occurrences across 0 files.",
+   "is_error": false
+  },
+  {
+   "run": "count",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "output_mode": "count",
+    "head_limit": 2
+   },
+   "output": "alpha.txt:2\nbeta.md:1\n\nFound 14 total occurrences across 10 files. with pagination = limit: 2",
+   "is_error": false
+  },
+  {
+   "run": "count",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "output_mode": "count",
+    "offset": 1,
+    "head_limit": 2
+   },
+   "output": "alpha.txt:2\n.hidden.txt:1\n\nFound 14 total occurrences across 10 files. with pagination = limit: 2, offset: 1",
+   "is_error": false
+  },
+  {
+   "run": "count",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "output_mode": "count",
+    "path": "alpha.txt"
+   },
+   "output": "alpha.txt:2\n\nFound 2 total occurrences across 1 file.",
+   "is_error": false
+  },
+  {
+   "run": "count",
+   "cwd": "",
+   "input": {
+    "pattern": "block.*block",
+    "output_mode": "count",
+    "multiline": true
+   },
+   "output": "multi.txt:1\n\nFound 1 total occurrence across 1 file.",
+   "is_error": false
+  },
+  {
+   "run": "count",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "output_mode": "count",
+    "offset": 99
+   },
+   "output": "No entries at this offset\n\nFound 14 total occurrences across 10 files. with pagination = offset: 99",
+   "is_error": false
+  },
+  {
+   "run": "count",
+   "cwd": "",
+   "input": {
+    "pattern": "-dash-",
+    "output_mode": "content"
+   },
+   "output": "dash.txt:1:a -dash- line",
+   "is_error": false
+  },
+  {
+   "run": "count",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "output_mode": "content",
+    "path": "long.txt"
+   },
+   "output": "1:[Omitted long matching line]\n2:short needle",
+   "is_error": false
+  },
+  {
+   "run": "count",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "output_mode": "content",
+    "path": "bin.dat"
+   },
+   "output": "binary file matches (found \"\\0\" byte around offset 6)",
+   "is_error": false
+  },
+  {
+   "run": "count",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "output_mode": "content",
+    "path": "with space"
+   },
+   "output": "with space\\s.txt:1:needle spaced",
+   "is_error": false
+  },
+  {
+   "run": "count",
+   "cwd": "",
+   "input": {
+    "pattern": "naïve",
+    "output_mode": "content"
+   },
+   "output": "uni.txt:1:naïve needle ü",
+   "is_error": false
+  },
+  {
+   "run": "count",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "output_mode": "content",
+    "path": "crlf.txt"
+   },
+   "output": "1:needle crlf",
+   "is_error": false
+  },
+  {
+   "run": "count",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "glob": "!*.txt"
+   },
+   "output": "Found 4 files\nsrc\\lib.rs\nsrc\\main.rs\nsrc\\deep\\x.py\nbeta.md",
+   "is_error": false
+  },
+  {
+   "run": "count",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "glob": "src/**"
+   },
+   "output": "Found 3 files\nsrc\\lib.rs\nsrc\\main.rs\nsrc\\deep\\x.py",
+   "is_error": false
+  },
+  {
+   "run": "count",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "glob": "**/deep/*"
+   },
+   "output": "Found 1 file\nsrc\\deep\\x.py",
+   "is_error": false
+  },
+  {
+   "run": "sub",
+   "cwd": "src",
+   "input": {
+    "pattern": "needle",
+    "path": ".."
+   },
+   "output": "Found 10 files\nC:\\capture\\mcp\\cap\\tree\\long.txt\nC:\\capture\\mcp\\cap\\tree\\alpha.txt\nlib.rs\nmain.rs\nC:\\capture\\mcp\\cap\\tree\\uni.txt\ndeep\\x.py\nC:\\capture\\mcp\\cap\\tree\\with space\\s.txt\nC:\\capture\\mcp\\cap\\tree\\crlf.txt\nC:\\capture\\mcp\\cap\\tree\\beta.md\nC:\\capture\\mcp\\cap\\tree\\.hidden.txt",
+   "is_error": false
+  },
+  {
+   "run": "sub",
+   "cwd": "src",
+   "input": {
+    "pattern": "needle",
+    "path": "..",
+    "output_mode": "content"
+   },
+   "output": "C:\\capture\\mcp\\cap\\tree\\alpha.txt:1:needle one\nC:\\capture\\mcp\\cap\\tree\\alpha.txt:3:needle two\nC:\\capture\\mcp\\cap\\tree\\.hidden.txt:1:needle hidden\nC:\\capture\\mcp\\cap\\tree\\crlf.txt:1:needle crlf\nC:\\capture\\mcp\\cap\\tree\\long.txt:1:[Omitted long matching line]\nC:\\capture\\mcp\\cap\\tree\\long.txt:2:short needle\nC:\\capture\\mcp\\cap\\tree\\beta.md:2:needle in beta\nC:\\capture\\mcp\\cap\\tree\\uni.txt:1:naïve needle ü\nlib.rs:2:// needle comment\nC:\\capture\\mcp\\cap\\tree\\with space\\s.txt:1:needle spaced\nmain.rs:2:    let needle = 1;\nmain.rs:3:    println!(\"{}\", needle);\ndeep\\x.py:1:needle = 'py'\ndeep\\x.py:3:    return needle",
+   "is_error": false
+  },
+  {
+   "run": "sub",
+   "cwd": "src",
+   "input": {
+    "pattern": "needle",
+    "path": "..",
+    "output_mode": "count"
+   },
+   "output": "C:\\capture\\mcp\\cap\\tree\\alpha.txt:2\nC:\\capture\\mcp\\cap\\tree\\.hidden.txt:1\nC:\\capture\\mcp\\cap\\tree\\beta.md:1\nC:\\capture\\mcp\\cap\\tree\\crlf.txt:1\nC:\\capture\\mcp\\cap\\tree\\long.txt:2\nC:\\capture\\mcp\\cap\\tree\\uni.txt:1\nmain.rs:2\nlib.rs:1\nC:\\capture\\mcp\\cap\\tree\\with space\\s.txt:1\ndeep\\x.py:2\n\nFound 14 total occurrences across 10 files.",
+   "is_error": false
+  },
+  {
+   "run": "sub",
+   "cwd": "src",
+   "input": {
+    "pattern": "needle",
+    "path": "../alpha.txt",
+    "output_mode": "content"
+   },
+   "output": "1:needle one\n3:needle two",
+   "is_error": false
+  },
+  {
+   "run": "sub",
+   "cwd": "src",
+   "input": {
+    "pattern": "needle"
+   },
+   "output": "Found 3 files\nlib.rs\nmain.rs\ndeep\\x.py",
+   "is_error": false
+  },
+  {
+   "run": "sub",
+   "cwd": "src",
+   "input": {
+    "pattern": "needle",
+    "glob": "deep/*"
+   },
+   "output": "Found 1 file\ndeep\\x.py",
+   "is_error": false
+  },
+  {
+   "run": "sub",
+   "cwd": "src",
+   "input": {
+    "pattern": "needle",
+    "path": "../alpha.txt",
+    "glob": "*.rs"
+   },
+   "output": "Found 1 file\nC:\\capture\\mcp\\cap\\tree\\alpha.txt",
+   "is_error": false
+  },
+  {
+   "run": "sub",
+   "cwd": "src",
+   "input": {
+    "pattern": "needle",
+    "path": "../alpha.txt",
+    "type": "rust"
+   },
+   "output": "Found 1 file\nC:\\capture\\mcp\\cap\\tree\\alpha.txt",
+   "is_error": false
+  },
+  {
+   "run": "extra",
+   "cwd": "",
+   "input": {
+    "pattern": "knot",
+    "path": "tie"
+   },
+   "output": "Found 16 files\ntie\\a b.txt\ntie\\a_b.txt\ntie\\a-b.txt\ntie\\a.b.txt\ntie\\a.txt\ntie\\a1.txt\ntie\\a10.txt\ntie\\a2.txt\ntie\\aB.txt\ntie\\ac.txt\ntie\\B.txt\ntie\\c.txt\ntie\\éa.txt\ntie\\eb.txt\ntie\\sub\\z.txt\ntie\\Z.txt",
+   "is_error": false
+  },
+  {
+   "run": "extra",
+   "cwd": "",
+   "input": {
+    "pattern": "knot",
+    "path": "wide",
+    "output_mode": "content"
+   },
+   "output": "wide\\crlf500.txt:1:wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwknot\nwide\\ctx.txt:1:knot short\nwide\\w500.txt:1:wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwknot\nwide\\w501.txt:1:[Omitted long matching line]",
+   "is_error": false
+  },
+  {
+   "run": "extra",
+   "cwd": "",
+   "input": {
+    "pattern": "knot",
+    "path": "wide",
+    "output_mode": "content",
+    "-C": 1
+   },
+   "output": "wide\\ctx.txt:1:knot short\nwide\\ctx.txt-2-[Omitted long context line]\n--\nwide\\crlf500.txt:1:wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwknot\n--\nwide\\w500.txt:1:wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwknot\n--\nwide\\w501.txt:1:[Omitted long matching line]",
+   "is_error": false
+  },
+  {
+   "run": "extra",
+   "cwd": "",
+   "input": {
+    "pattern": "needle two",
+    "output_mode": "content",
+    "-C": 1,
+    "-A": 3
+   },
+   "output": "alpha.txt-2-hay\nalpha.txt:3:needle two\nalpha.txt-4-hay",
+   "is_error": false
+  },
+  {
+   "run": "extra",
+   "cwd": "",
+   "input": {
+    "pattern": "needle two",
+    "output_mode": "content",
+    "context": 2,
+    "-C": 0
+   },
+   "output": "alpha.txt-1-needle one\nalpha.txt-2-hay\nalpha.txt:3:needle two\nalpha.txt-4-hay\nalpha.txt-5-hay",
+   "is_error": false
+  },
+  {
+   "run": "extra",
+   "cwd": "",
+   "input": {
+    "pattern": "needle two",
+    "output_mode": "content",
+    "-B": 1,
+    "-C": 2
+   },
+   "output": "alpha.txt-1-needle one\nalpha.txt-2-hay\nalpha.txt:3:needle two\nalpha.txt-4-hay\nalpha.txt-5-hay",
+   "is_error": false
+  },
+  {
+   "run": "extra",
+   "cwd": "",
+   "input": {
+    "pattern": "zzznomatch",
+    "offset": 3
+   },
+   "output": "No files found",
+   "is_error": false
+  },
+  {
+   "run": "extra",
+   "cwd": "",
+   "input": {
+    "pattern": "zzznomatch",
+    "output_mode": "content",
+    "offset": 3
+   },
+   "output": "No matches found\n\n[Showing results with pagination = offset: 3]",
+   "is_error": false
+  },
+  {
+   "run": "extra",
+   "cwd": "",
+   "input": {
+    "pattern": "zzznomatch",
+    "output_mode": "count",
+    "offset": 3
+   },
+   "output": "No matches found\n\nFound 0 total occurrences across 0 files. with pagination = offset: 3",
+   "is_error": false
+  },
+  {
+   "run": "extra",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "output_mode": "content",
+    "path": "alpha.txt",
+    "-o": true
+   },
+   "output": "1:needle\n3:needle",
+   "is_error": false
+  },
+  {
+   "run": "extra",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "path": "alpha.txt",
+    "output_mode": "content",
+    "-n": false
+   },
+   "output": "needle one\nneedle two",
+   "is_error": false
+  },
+  {
+   "run": "extra",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "output_mode": "content",
+    "path": "alpha.txt",
+    "-A": 1,
+    "head_limit": 2
+   },
+   "output": "1:needle one\n2-hay\n\n[Showing results with pagination = limit: 2]",
+   "is_error": false
+  },
+  {
+   "run": "extra",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "path": "src/main.rs"
+   },
+   "output": "Found 1 file\nsrc\\main.rs",
+   "is_error": false
+  },
+  {
+   "run": "extra",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "output_mode": "content",
+    "-o": true,
+    "-C": 1,
+    "path": "alpha.txt"
+   },
+   "output": "1:needle\n2-hay\n3:needle\n4-hay",
+   "is_error": false
+  },
+  {
+   "run": "extra",
+   "cwd": "",
+   "input": {
+    "pattern": "start.*\\n.*middle",
+    "output_mode": "content",
+    "multiline": true,
+    "-o": true
+   },
+   "output": "multi.txt:1:start of block\nmulti.txt:2:middle",
+   "is_error": false
+  },
+  {
+   "run": "extra",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "path": "./src"
+   },
+   "output": "Found 3 files\nsrc\\lib.rs\nsrc\\main.rs\nsrc\\deep\\x.py",
+   "is_error": false
+  },
+  {
+   "run": "extra",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "path": "src\\deep"
+   },
+   "output": "Found 1 file\nsrc\\deep\\x.py",
+   "is_error": false
+  },
+  {
+   "run": "extra",
+   "cwd": "",
+   "input": {
+    "pattern": "(?i)needle upper",
+    "output_mode": "content"
+   },
+   "output": "alpha.txt:7:NEEDLE upper",
+   "is_error": false
+  },
+  {
+   "run": "extra",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "-i": true,
+    "output_mode": "count",
+    "glob": "alpha*"
+   },
+   "output": "alpha.txt:3\n\nFound 3 total occurrences across 1 file.",
+   "is_error": false
+  },
+  {
+   "run": "anchor",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "path": "src",
+    "glob": "deep/*"
+   },
+   "output": "No files found",
+   "is_error": false
+  },
+  {
+   "run": "anchor",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "path": "src",
+    "glob": "src/deep/*"
+   },
+   "output": "Found 1 file\nsrc\\deep\\x.py",
+   "is_error": false
+  },
+  {
+   "run": "anchor",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "path": "src",
+    "glob": "/deep/*"
+   },
+   "output": "No files found",
+   "is_error": false
+  },
+  {
+   "run": "anchor",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "glob": "/alpha.txt"
+   },
+   "output": "Found 1 file\nalpha.txt",
+   "is_error": false
+  },
+  {
+   "run": "anchor",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "glob": "!src/"
+   },
+   "output": "Found 7 files\nlong.txt\nalpha.txt\nuni.txt\nwith space\\s.txt\ncrlf.txt\nbeta.md\n.hidden.txt",
+   "is_error": false
+  },
+  {
+   "run": "anchor",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "glob": "*.RS"
+   },
+   "output": "No files found",
+   "is_error": false
+  },
+  {
+   "run": "anchor",
+   "cwd": "",
+   "input": {
+    "pattern": "needle",
+    "path": "src",
+    "glob": "/src/*.rs"
+   },
+   "output": "Found 2 files\nsrc\\lib.rs\nsrc\\main.rs",
+   "is_error": false
+  }
+ ]
+}
